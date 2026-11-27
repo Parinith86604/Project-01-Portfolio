@@ -10,6 +10,7 @@ A responsive personal developer portfolio website built with semantic HTML5 and 
 - **Specialization:** Artificial Intelligence and Machine Learning
 - **Institution:** RV University
 - **Focus Areas:** Full Stack Web Development, Python Development, AI & ML
+- **Email:** parinithn.btech23@rvu.edu.in
 
 ---
 
@@ -52,11 +53,10 @@ A responsive personal developer portfolio website built with semantic HTML5 and 
 
 ---
 
-## ✉️ Contact Information & Email Placeholder Note
-> [!NOTE]
-> In accordance with your privacy preferences, an editable email placeholder has been retained in the contact section:
-> - **Current Placeholder:** `[your.email@example.com]` in `index.html` (Lines 185-188).
-> - **Action Required:** Open `index.html`, find `your.email@example.com`, and replace both the `href="mailto:..."` and the visible link text with your confirmed personal or student email when you are ready to publish.
+## ✉️ Contact Information
+- **Email:** [parinithn.btech23@rvu.edu.in](mailto:parinithn.btech23@rvu.edu.in)
+- **GitHub:** [github.com/Parinith86604](https://github.com/Parinith86604)
+- **LinkedIn:** [linkedin.com/in/parinith-n-10568334a](https://linkedin.com/in/parinith-n-10568334a/)
 
 ---
 
