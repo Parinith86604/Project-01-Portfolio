@@ -1,106 +1,77 @@
-# Project 01 — Personal Portfolio Landing Page
+# Parinith N — Personal Developer Portfolio
 
-A modern, responsive personal developer portfolio built with semantic HTML5 and CSS3 (Flexbox & Grid).
+A responsive personal developer portfolio website built with semantic HTML5 and CSS3 (Flexbox & Grid), showcasing my background, academic specialization, verified technical skills, and featured software projects.
 
 ---
 
-## 🚀 Live Demo & Links
-- **Live Site (GitHub Pages):** `https://[your-username].github.io/Project-01-Portfolio/`
-- **GitHub Repository:** `https://github.com/[your-username]/Project-01-Portfolio`
+## 👨‍💻 Developer Overview
+- **Name:** Parinith N
+- **Education:** B.Tech in Computer Science Engineering (2023–2027)
+- **Specialization:** Artificial Intelligence and Machine Learning
+- **Institution:** RV University
+- **Focus Areas:** Full Stack Web Development, Python Development, AI & ML
+
+---
+
+## 🚀 Live Demo & Profiles
+- **Portfolio Live Link (GitHub Pages):** `https://Parinith86604.github.io/Project-01-Portfolio/`
+- **GitHub Repository:** [Project-01-Portfolio](https://github.com/Parinith86604/Project-01-Portfolio)
+- **GitHub Profile:** [github.com/Parinith86604](https://github.com/Parinith86604)
+- **LinkedIn Profile:** [linkedin.com/in/parinith-n-10568334a](https://linkedin.com/in/parinith-n-10568334a/)
+
+---
+
+## 🛠️ Technical Skills
+1. **HTML5:** Semantic document architecture, accessibility (a11y), and web standards.
+2. **CSS3:** Responsive layouts with Flexbox and CSS Grid, custom properties, and fluid scaling.
+3. **JavaScript:** ES6+ features, asynchronous logic, DOM manipulation, and dynamic user interfaces.
+4. **Python:** Application development, data handling, backend scripting, and RESTful API integrations.
+5. **Git and GitHub:** Version control, collaborative workflows, and GitHub Pages deployments.
+- *Academic Specialization & Interest:* Artificial Intelligence and Machine Learning.
+
+---
+
+## 📂 Featured Verified Projects
+1. **WindSignal – UK Wind Forecast Monitor**
+   - **Description:** A UK wind forecast monitoring application that uses the Elexon Insights API to present wind forecast information versus actual generation, complete with forecast accuracy metrics and interactive visualizations.
+   - **Repository:** [windsignal-uk-wind-forecast-monitor](https://github.com/Parinith86604/windsignal-uk-wind-forecast-monitor)
+   - **Tech:** Python, Elexon Insights API, Full Stack, Data Visualization
+
+2. **Taskflow – Productivity Application**
+   - **Description:** A responsive productivity and task management web application built to help users organize, prioritize, and track their daily workflows efficiently across devices.
+   - **Repository:** [taskflow-productivity](https://github.com/Parinith86604/taskflow-productivity)
+   - **Live Application:** [taskflow-productivity-web-sable.vercel.app](https://taskflow-productivity-web-sable.vercel.app/)
+   - **Tech:** JavaScript, React, Productivity, Responsive Web
 
 ---
 
 ## 🎨 Design Decision I Am Proud Of
 > **Accessibility-First Dark Mode Palette with Fluid Hierarchy:**
-> I chose a cohesive high-contrast palette anchored on **Jet Black (`#090B10`)** and **Charcoal (`#111720`)**, highlighted by **Cerulean Blue (`#007BA7`)**, **Bright Blue (`#38B8E2`)**, and high-energy **Neon Rose (`#FF2E74`)**. 
-> Beyond the visual aesthetics, I am particularly proud of the accessible touch targets (all links and buttons maintain a minimum of 44px–48px interactive height), distinct `:focus-visible` keyboard rings, and clean layout transitions using CSS Grid `repeat(auto-fit, minmax(...))` which seamlessly adapts across mobile, tablet, and widescreen desktop screens without horizontal overflow or clipping.
+> Designed around a high-contrast dark theme utilizing **Jet Black (`#090B10`)** and **Charcoal (`#111720`)** accented by **Cerulean Blue (`#007BA7`)**, **Bright Blue (`#38B8E2`)**, and **Neon Rose (`#FF2E74`)**.
+> The portfolio strictly prioritizes accessibility with touch targets adhering to ≥ 44px–48px heights, high-contrast `:focus-visible` keyboard rings, and responsive CSS Grid structures (`repeat(auto-fit, minmax(...))`) ensuring seamless viewing on mobile (360px), tablet (768px), and desktop (1280px).
 
 ---
 
-## 📋 Features & Specifications
-
-- **Semantic HTML5 Structure:** Clean layout utilizing `<header>`, `<nav>`, `<main>`, `<section>` (with targeted `id`s for quick navigation), and `<footer>`.
-- **Heading Order:** Strict heading hierarchy starting with exactly one `<h1>` in the intro/hero section, followed by section `<h2>`s and card `<h3>`s.
-- **CSS Flexbox & Grid:**
-  - **Flexbox:** Navigation bar, button groups, badge tags, and footer.
-  - **Grid:** Technical skills layout and project showcase cards.
-- **About Section:** Clear introduction with editable placeholders for custom personal bios and avatar illustration.
-- **5 Technical Skills:**
-  1. HTML5
-  2. CSS3 (Flexbox & Grid)
-  3. JavaScript (ES6+)
-  4. Git & GitHub
-  5. Responsive Design
-- **2 Project Cards:**
-  - Includes responsive mockup images with meaningful `alt` text, tags, one-line summary, live link, and GitHub repository links.
-- **Contact & Socials:**
-  - Direct `mailto:` contact box.
-  - Social media links (GitHub, LinkedIn, Twitter/X, Email).
-- **Responsive Navigation Bar:**
-  - Desktop: Clean inline flex navigation with subtle neon hover underline animations.
-  - Mobile/Tablet (< 768px): Hamburger button toggle with full touch-friendly dropdown.
-- **Polish & Accessibility:**
-  - Smooth scrolling (`scroll-behavior: smooth`).
-  - Hover states on interactive cards, buttons, and links.
-  - Visible keyboard focus rings (`:focus-visible` with neon rose accent).
-  - Meaningful `alt` text on all images.
+## ✉️ Contact Information & Email Placeholder Note
+> [!NOTE]
+> In accordance with your privacy preferences, an editable email placeholder has been retained in the contact section:
+> - **Current Placeholder:** `[your.email@example.com]` in `index.html` (Lines 185-188).
+> - **Action Required:** Open `index.html`, find `your.email@example.com`, and replace both the `href="mailto:..."` and the visible link text with your confirmed personal or student email when you are ready to publish.
 
 ---
 
-## 📁 File Structure
+## 🌐 Publishing to GitHub Pages
 
-```text
-Project-01-Portfolio/
-├── index.html                  # Semantic HTML5 markup
-├── style.css                   # Custom CSS styling (Flexbox, Grid, Responsive)
-├── README.md                   # Documentation, design note, and submission info
-└── images/
-    ├── profile-placeholder.svg # Profile avatar illustration
-    ├── project-preview-1.svg   # Project 1 preview card mockup
-    └── project-preview-2.svg   # Project 2 preview card mockup
-```
-
----
-
-## ✏️ How to Personalize Your Information
-
-Replace the placeholder text in `index.html` with your own details:
-1. `[Your Name]` → Your name in `<title>`, `.logo`, and `<h1>`.
-2. `[Add your two-line introduction here...]` → Your personal bio in `<p class="hero-description">`.
-3. `[your.email@example.com]` → Your contact email in `<section id="contact">` and `<footer>`.
-4. `[your-username]`, `[your-profile]`, `[your-handle]` → Your GitHub, LinkedIn, and Twitter profile handles.
-5. `[Project 1/2 Name]` and descriptions → Your custom project details.
-
----
-
-## 📱 Testing Responsiveness
-
-This portfolio was tested across standard viewports:
-- **Mobile (360px):** Single-column layout, compact typography, accessible stacked tap targets (min 44px–48px), hamburger nav toggle.
-- **Tablet (768px):** Two-column card wrap, readable margins, smooth responsive scaling.
-- **Desktop (1280px+):** Full multi-column grid, sticky navbar with hover states, side-by-side hero presentation.
-
----
-
-## 🌐 How to Publish on GitHub Pages
-
-1. Initialize git and commit your files:
+1. Commit and push changes:
    ```bash
-   git init
    git add .
-   git commit -m "feat: complete InternCircle Project 01 portfolio landing page"
-   ```
-2. Create a new repository on GitHub named `Project-01-Portfolio`.
-3. Link the remote and push your code:
-   ```bash
+   git commit -m "feat: update portfolio with verified details for Parinith N"
    git branch -M main
-   git remote add origin https://github.com/<YOUR-GITHUB-USERNAME>/Project-01-Portfolio.git
+   git remote add origin https://github.com/Parinith86604/Project-01-Portfolio.git
    git push -u origin main
    ```
-4. Turn on GitHub Pages:
-   - Go to your repository **Settings** tab.
-   - Click on **Pages** in the left sidebar.
-   - Under **Build and deployment > Branch**, select `main` and `/ (root)`.
+2. Enable GitHub Pages in your repository:
+   - Navigate to **Settings > Pages**.
+   - Under **Build and deployment > Branch**, choose `main` and `/ (root)`.
    - Click **Save**.
-5. Your live link will be available at:
-   `https://<YOUR-GITHUB-USERNAME>.github.io/Project-01-Portfolio/`
+3. Your portfolio will be live at `https://Parinith86604.github.io/Project-01-Portfolio/`.
