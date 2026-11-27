@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111720"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#007BA7"/>
+      <stop offset="100%" stop-color="#38B8E2"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" rx="16" fill="url(#p1Grad)"/>
+  <rect x="20" y="20" width="560" height="40" rx="8" fill="#1b2432"/>
+  <circle cx="45" cy="40" r="6" fill="#FF2E74"/>
+  <circle cx="65" cy="40" r="6" fill="#38B8E2"/>
+  <circle cx="85" cy="40" r="6" fill="#007BA7"/>
+  <rect x="110" y="30" width="280" height="20" rx="4" fill="#090B10" opacity="0.8"/>
+  <!-- UI mockup elements -->
+  <rect x="40" y="85" width="220" height="28" rx="6" fill="url(#accent1)"/>
+  <rect x="40" y="130" width="320" height="14" rx="4" fill="#ffffff" opacity="0.7"/>
+  <rect x="40" y="155" width="260" height="14" rx="4" fill="#ffffff" opacity="0.4"/>
+  <rect x="40" y="195" width="110" height="36" rx="8" fill="#FF2E74"/>
+  <rect x="400" y="90" width="160" height="230" rx="12" fill="#1b2432" stroke="#38B8E2" stroke-width="2" stroke-dasharray="4"/>
+  <rect x="420" y="115" width="120" height="70" rx="6" fill="#090B10"/>
+  <rect x="420" y="200" width="120" height="12" rx="3" fill="#38B8E2" opacity="0.6"/>
+  <rect x="420" y="222" width="90" height="12" rx="3" fill="#ffffff" opacity="0.3"/>
+  <rect x="420" y="260" width="120" height="30" rx="6" fill="url(#accent1)"/>
+</svg>
