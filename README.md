@@ -33,9 +33,9 @@ A responsive personal developer portfolio website built with semantic HTML5 and 
 
 ## 📂 Featured Verified Projects
 1. **WindSignal – UK Wind Forecast Monitor**
-   - **Description:** A UK wind forecast monitoring application that uses the Elexon Insights API to present wind forecast information versus actual generation, complete with forecast accuracy metrics and interactive visualizations.
+   - **Description:** A React + FastAPI application for evaluating national Great Britain wind-generation forecasts against actual generation using public Elexon Insights Solution datasets (`FUELHH` and `WINDFOR`), complete with forecast accuracy metrics and interactive visualizations.
    - **Repository:** [windsignal-uk-wind-forecast-monitor](https://github.com/Parinith86604/windsignal-uk-wind-forecast-monitor)
-   - **Tech:** Python, Elexon Insights API, Full Stack, Data Visualization
+   - **Tech:** Python, FastAPI, React, Elexon Insights API
 
 2. **Taskflow – Productivity Application**
    - **Description:** A responsive productivity and task management web application built to help users organize, prioritize, and track their daily workflows efficiently across devices.
