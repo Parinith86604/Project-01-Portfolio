@@ -15,7 +15,7 @@ A responsive personal developer portfolio website built with semantic HTML5 and 
 ---
 
 ## 🚀 Live Demo & Profiles
-- **Portfolio Live Link (GitHub Pages):** `https://Parinith86604.github.io/Project-01-Portfolio/`
+- **Portfolio Live Link (GitHub Pages):** [Open My Live Portfolio](https://parinith86604.github.io/Project-01-Portfolio/)
 - **GitHub Repository:** [Project-01-Portfolio](https://github.com/Parinith86604/Project-01-Portfolio)
 - **GitHub Profile:** [github.com/Parinith86604](https://github.com/Parinith86604)
 - **LinkedIn Profile:** [linkedin.com/in/parinith-n-10568334a](https://linkedin.com/in/parinith-n-10568334a/)
