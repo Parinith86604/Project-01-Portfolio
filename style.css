@@ -429,18 +429,21 @@ main {
 
 .skill-icon-wrapper {
   font-family: monospace;
-  font-size: 1.1rem;
+  font-size: 0.9rem;
   font-weight: 700;
   color: var(--bright-blue);
   background-color: var(--bg-charcoal);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
+  min-width: 44px;
+  width: fit-content;
+  padding: 0.35rem 0.75rem;
+  height: 38px;
   border-radius: var(--border-radius-sm);
   margin-bottom: 1.25rem;
   border: 1px solid var(--border-subtle);
+  letter-spacing: -0.5px;
 }
 
 .skill-name {
